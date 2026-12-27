@@ -2,23 +2,29 @@
 
 <p align="center">
   Ph.D. Student in Computer Science · University of Manitoba · <a href="https://sites.google.com/view/mambalab">MAMBA Lab</a><br>
-  Software engineering research on code review and large language models
+  AI researcher. I study how AI can help people build better software.
 </p>
 
 <p align="center">
   <a href="https://taufiqul-islam-khan.github.io/"><img src="badge-website.svg" alt="Website"></a>
-  <a href="https://scholar.google.com/citations?user=yINPGNUAAAAJ"><img src="https://img.shields.io/badge/Google%20Scholar-Profile-4285F4?style=flat-square&logo=googlescholar&logoColor=white" alt="Google Scholar"></a>
-  <a href="https://www.linkedin.com/in/taufiqul-islam-khan-55603a1b8/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:taufiqulislamkhan@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-555555?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://scholar.google.com/citations?user=yINPGNUAAAAJ"><img src="badge-google-scholar.svg" alt="Google Scholar"></a>
+  <a href="https://www.linkedin.com/in/taufiqul-islam-khan-55603a1b8/"><img src="badge-linkedin.svg" alt="LinkedIn"></a>
+  <a href="mailto:taufiqulislamkhan@gmail.com"><img src="badge-email.svg" alt="Email"></a>
 </p>
 
 ---
 
 ### About
 
-I am a Ph.D. student in the Department of Computer Science at the University of Manitoba, supervised by [Prof. Shaowei Wang](https://sites.google.com/view/mambalab). I completed my M.Sc. in the same department in 2026. My research studies how well large language models review code, and how we should measure it.
+I am an AI researcher, instructor and former software engineer. I am interested in how AI can help developers build better software and I like working on problems that matter in practice.
 
-I also teach. I was a Sessional Instructor for COMP 3350 (Software Engineering I) and COMP 2450 (Software Development 1) at the University of Manitoba. Before that, I was a Lecturer at BRAC University for over three years and a software engineer in Dhaka.
+I am a Ph.D. student in Computer Science at the University of Manitoba, where I also completed a fully funded M.Sc. in 2026. I work with [Prof. Shaowei Wang](https://sites.google.com/view/mambalab) at the MAMBA Lab.
+
+Teaching is a big part of my work. In 2026 I taught Software Engineering I (COMP 3350) and Software Development 1 (COMP 2450) at the University of Manitoba. Before that, I was a full-time lecturer at BRAC University for over three years.
+
+In industry, I built data pipelines and a license plate detection system at ServiceEngine and Spring Boot services for a Japanese client at BJIT Group.
+
+More about me and my work is on [my website](https://taufiqul-islam-khan.github.io/).
 
 ### Research Interests
 
@@ -37,7 +43,7 @@ I also teach. I was a Sessional Instructor for COMP 3350 (Software Engineering I
 | Venue | Paper |
 | :---: | :--- |
 | ![EMSE](badge-emse.svg) | **A Survey of Code Review Benchmarks and Evaluation Practices in Pre-LLM and LLM Era**<br>**T. I. Khan**, S. Wang, H. Zhang, T.-H. Chen<br>[[Paper]](https://doi.org/10.48550/arXiv.2602.13377) |
-| ![arXiv](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) | **FineCR: A Fine-Grained Benchmark for Evaluating LLMs on Raising Code Review and its Resolution**<br>**T. I. Khan**, S. Wang, H. Zhang, M. Asaduzzaman<br>[[Paper]](https://doi.org/10.48550/arXiv.2612.01019) |
+| ![arXiv](badge-arxiv.svg) | **FineCR: A Fine-Grained Benchmark for Evaluating LLMs on Raising Code Review and its Resolution**<br>**T. I. Khan**, S. Wang, H. Zhang, M. Asaduzzaman<br>[[Paper]](https://doi.org/10.48550/arXiv.2612.01019) |
 | ![ICAICT](badge-icaict.svg) | **6LoWPAN Based Futuristic Smart Architecture for Home Automation**<br>S. M. J. Hasan, M. Ali, **T. I. Khan**, F. Afrin, M. M. Islam<br>[[Paper]](https://doi.org/10.1109/ICAICT51780.2020.9333483) |
 
 Full list on [Google Scholar](https://scholar.google.com/citations?user=yINPGNUAAAAJ).
@@ -54,7 +60,7 @@ Full list on [Google Scholar](https://scholar.google.com/citations?user=yINPGNUA
 
 ### Tools I Use
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Java](https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![LaTeX](https://img.shields.io/badge/LaTeX-008080?style=flat-square&logo=latex&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
+![Python](badge-python.svg) ![Java](badge-java.svg) ![TensorFlow](badge-tensorflow.svg) ![Spring Boot](badge-spring-boot.svg) ![JavaScript](badge-javascript.svg) ![React](badge-react.svg) ![Docker](badge-docker.svg) ![LaTeX](badge-latex.svg) ![Git](badge-git.svg) ![AWS](badge-aws.svg)
 
 ---
 
