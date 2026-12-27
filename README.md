@@ -64,4 +64,4 @@ Full list on [Google Scholar](https://scholar.google.com/citations?user=yINPGNUA
 
 ---
 
-<p align="center"><sub>Open to research collaboration on code review, LLM evaluation and software engineering tools.</sub></p>
+<p align="center"><sub>Open to research collaboration on AI for software engineering, LLM evaluation and developer tools.</sub></p>
